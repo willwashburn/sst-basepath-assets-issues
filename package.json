@@ -1,0 +1,18 @@
+{
+  "name": "sst-basepath-repro",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev": "npx sst dev",
+    "deploy": "npx sst deploy",
+    "remove": "npx sst remove",
+    "build": "npm run -w web build",
+    "verify": "bash ./scripts/verify-basepath.sh"
+  },
+  "devDependencies": {
+    "sst": "4.5.11"
+  }
+}
